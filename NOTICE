@@ -1,0 +1,27 @@
+# Third-party Notices
+
+This project draws inspiration from the following open-source projects.
+**No source code, UI assets, or icons are directly copied from any of them.**
+
+## Inspiration (algorithm / architecture only)
+
+| Project | License | What we learned |
+|---|---|---|
+| [Clipy](https://github.com/Clipy/Clipy) | MIT | Pasteboard polling pattern, history UX |
+| [Maccy](https://github.com/p0deje/Maccy) | MIT | Clipboard exclusion list, search behavior |
+| [FeHelper](https://github.com/zxlie/FeHelper) | Apache-2.0 | Pluggable tool-box concept |
+
+## Functional benchmark (no code reuse)
+
+- **Snipaste** — closed source. We aim for similar pin-screen UX; no asset or code is shared.
+- **Raycast** — closed source. We benchmark hotkey UX only.
+- **Alfred** — closed source. We benchmark workflow ergonomics only.
+
+## System APIs
+
+This project uses Apple's macOS frameworks (ScreenCaptureKit, AppKit, Foundation) via [objc2](https://github.com/madsmtm/objc2) bindings (MIT).
+
+---
+
+If you believe we have inadvertently used your work without proper attribution,
+please open an issue at https://github.com/junhey/tool-helper/issues.

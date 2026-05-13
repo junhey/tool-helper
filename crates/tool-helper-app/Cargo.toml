@@ -1,0 +1,36 @@
+[package]
+name = "tool-helper-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "tool-helper main application — orchestrates module lifecycle and hosts shared services"
+
+[[bin]]
+name = "tool-helper"
+path = "src/main.rs"
+
+[dependencies]
+tool-helper-core.workspace = true
+
+# Bring all built-in modules in. They self-register via `inventory::submit!`.
+module-clipboard = { path = "../module-clipboard" }
+module-snap = { path = "../module-snap" }
+module-finder = { path = "../module-finder" }
+
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+inventory.workspace = true
+
+# Tauri integration is added once `cargo tauri init` has been run; placeholder for now.
+# tauri.workspace = true
+# tauri-plugin-global-shortcut.workspace = true
+
+# [build-dependencies]
+# tauri-build.workspace = true

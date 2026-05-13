@@ -1,0 +1,49 @@
+# Rust / Cargo
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# Tauri
+/src-tauri/target
+/apps/ui/dist
+/apps/ui/.vite
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+
+# Editor
+.vscode/
+.idea/
+*.iml
+.zed/
+
+# Build artifacts
+*.dmg
+*.pkg
+*.app
+/release/
+/dist/
+
+# Signing & secrets
+*.p12
+*.cer
+*.provisionprofile
+*.mobileprovision
+.env
+.env.local
+.env.*.local
+notarization-credentials.json
+
+# Logs
+*.log
+logs/

@@ -1,0 +1,23 @@
+[package]
+name = "module-snap"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Region screenshot + pin-to-screen module (Snipaste-style)"
+
+[dependencies]
+tool-helper-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+inventory.workspace = true
+
+# Native NSWindow for pin overlays (per SPEC §2.2: webview can't carry it)
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2.workspace = true
+objc2-foundation.workspace = true
+objc2-app-kit.workspace = true

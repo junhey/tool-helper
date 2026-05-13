@@ -1,0 +1,17 @@
+[package]
+name = "module-finder"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Spotlight-like launcher: app launcher + mdfind passthrough + system actions"
+
+[dependencies]
+tool-helper-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+inventory.workspace = true
